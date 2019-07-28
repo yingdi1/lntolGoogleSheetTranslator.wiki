@@ -2,4 +2,4 @@
 
 Sheet name = "lntol " + projectName
 
-2) Delete a project,  if you would like to delete a project, just delete the corresponding sheet, next time translate it will detect the change and update the sidebar automatically,
+2) Delete a project,  if you would like to delete a project, just delete the corresponding sheet, next time translate it will detect the change and update the sidebar automatically.

@@ -5,3 +5,4 @@ Select a block of text and try our translate button. It will append the translat
 This tool is currently supporting 104 different languages.
 It can create as many as projects as you like.
 Each projects supports one source language and multiple target languages. 
+## Create & Delete Project

@@ -6,3 +6,8 @@ This tool is currently supporting 104 different languages.
 It can create as many as projects as you like.
 Each projects supports one source language and multiple target languages. 
 ## Create & Delete Project
+
+You can create any many as projects as you like. But you cannot create 2 projects with same name since new sheet name is based on project.
+Sheet name = "lntol " + projectName
+
+Delete a project, if you would like to delete a project, just delete the corresponding sheet, next time translate it will detect the change and update the sidebar automatically.

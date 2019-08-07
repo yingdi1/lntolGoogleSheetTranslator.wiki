@@ -1,4 +1,4 @@
-Lntol Google Sheet Translator can translate anything you selected in google sheet. For the first time to setup the project , click on translate will setup the template.
+Lntol Sheet Translator can translate anything you selected in google sheet. For the first time to setup the project , click on translate will setup the template.
 
 Select any block of cells before clicking on `translate` button will translate all the cells to the end of translation file.Empty cell will be skipped automatically.
 
